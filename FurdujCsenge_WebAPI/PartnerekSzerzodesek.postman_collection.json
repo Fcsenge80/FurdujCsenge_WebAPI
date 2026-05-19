@@ -1,0 +1,168 @@
+{
+  "info": {
+    "_postman_id": "10375943-9cfe-49d0-88da-cb8d90d5181c",
+    "name": "PartnerekSzerzodesek",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "42453917"
+  },
+  "item": [
+    {
+      "name": "PostPartner",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n     \"partnerNev\": \"Teszt1 Kft.\",\r\n     \"email\": \"teszt1kft@teszt1.hu\"\r\n }\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7250/api/Partnerek",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7250",
+          "path": [
+            "api",
+            "Partnerek"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetPartnerek",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7250/api/Partnerek",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7250",
+          "path": [
+            "api",
+            "Partnerek"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PostSzerzodes",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": " {\r\n         \"szerzodesSzam\": \"SZER2025/123\",\r\n         \"igazgatoJovahagyta\": false,\r\n         \"szerzodesTargya\": \"Szerződésnyilvántartó szoftver fejlesztése\",\r\n         \"partnerId\": 1\r\n    }\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7250/api/Szerzodesek",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7250",
+          "path": [
+            "api",
+            "Szerzodesek"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetSzerzodesek",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7250/api/Szerzodesek",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7250",
+          "path": [
+            "api",
+            "Szerzodesek"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PutSzerzodes",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n         \"id\": 1,\r\n         \"szerzodesSzam\": \"SZER2025/123\",\r\n         \"igazgatoJovahagyta\": true,\r\n         \"szerzodesTargya\": \"Szerződésnyilvántartó szoftver fejlesztése\",\r\n         \"partnerId\": 1\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7250/api/Szerzodesek/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7250",
+          "path": [
+            "api",
+            "Szerzodesek",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PutRosszIdSzerzodes",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n         \"id\": 2,\r\n         \"szerzodesSzam\": \"SZER2025/123\",\r\n         \"igazgatoJovahagyta\": true,\r\n         \"szerzodesTargya\": \"Szerződésnyilvántartó szoftver fejlesztése\",\r\n         \"partnerId\": 1\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7250/api/Szerzodesek/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7250",
+          "path": [
+            "api",
+            "Szerzodesek",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
